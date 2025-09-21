@@ -1,0 +1,6 @@
+
+==================================================
+conda activate monkeypox_env2
+cd C:\Users\Panashe Bwerudza\mpox9
+python -m streamlit run mpox9.py
+==========================================

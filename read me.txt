@@ -1,0 +1,13 @@
+The idea was to have something that authorities can use to monitor or see what people are saying, especially
+ in response to disasters. The idea was brought about by Cyclone Idai. People were warned to evacuate
+ a month before the cyclone hit, but some of the residents in Chimanimani would take to social media
+ and post how they would never leave and other things. Now, if the government had had something to
+ isolate tweets at the time that had something to do with the cyclone, they would have forcefully
+ evacuated people and saved lives. In this case, monkeypoxwas just used as a case study. the idea was
+ to get peoples views on different matters that required attention without the people knowing to 
+prevent bias and polished answers, of course, while observing data privacy laws. people post 
+online whatever they are thinking and no matter how absurd, the authorities should know that thats 
+how some individuals are seeing or responding to a certain situation so that they can make data-driven
+ actions. so the app developed would allow authorities to enter a key search word choose location and
+ bing up all tweets matching key word and do sentiment analysis and bring about a lot of insights to
+ help decision making.
